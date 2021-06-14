@@ -4,17 +4,28 @@
 
 # 특징
 
-key와 value 쌍으로 이루어져 있으며 key는 속성/행동의 이름이며 value는 속성/행동의 값이다.
-* key + 문자열 조합으로 key의 값을 저장하거나, 불러올 수 있다.
+key와 value 쌍으로 이루어져 있으며, key=이름 value=값이다.
 
-# 사용법
+### 객체 생성 방법
 
+```
+// 중괄호
+var person = {
+  name: 'kim',
+  age: 30
+};
+
+// new 생성자
+var person = new Object();
+```
+
+### 값 가져오는 방법
 ```
 var person = {
   name: 'kim',
   age: 30
 };
 
-console.log(person.name);    // 값 가져오는 방법 1
-console.log(person['name']); // 값 가져오는 방법 2
+console.log(person.name);    // 속성 접근자('.' = dot) 사용
+console.log(person['name']); // 중괄호에 key 이름 문자열 삽입
 ```
